@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Thal Material Identifier</string>
+    <string name="library_title">Material Library</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="pick_image">Choose from Gallery</string>
+    <string name="open_library">Material Library</string>
+    <string name="hint">Take a close-up photo of a material surface in good, even light. The app analyses colour and texture on your device to suggest what it is.</string>
+    <string name="analysing">Analysing…</string>
+    <string name="no_camera">No camera app available</string>
+    <string name="load_failed">Could not load that image</string>
+    <string name="disclaimer">Results are estimates from colour and texture only. Confirm important identifications with a physical test.</string>
+</resources>
